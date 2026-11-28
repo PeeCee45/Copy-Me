@@ -9,5 +9,5 @@ export const LINKS = {
   android: RELEASES,
   macLinux: RELEASES,
 
-  web: 'https://copy-me.vercel.app',
+  web: 'https://copyme-web.vercel.app',
 };
