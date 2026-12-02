@@ -4,7 +4,7 @@
 }
 @media (prefers-color-scheme: dark) {
   :root { --bg: #161512; --card: #201f1c; --text: #f1efe9; --muted: #9a968d; --line: #35332e;
-    --accent: #ff7a4d; --accent-t: #1a1008; --ok: #4cc27c; --soft: #2d2018; }
+    --accent: #ff7a4d; --accent-t: #ffffff; --ok: #4cc27c; --soft: #2d2018; }
 }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 72px; }

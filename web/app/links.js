@@ -6,8 +6,8 @@ export const LINKS = {
   repo: 'https://github.com/PeeCee45/Copy-Me',
 
   windows: RELEASES,
-  android: RELEASES,
+  android: "https://expo.dev/artifacts/eas/4eaxw0Qk2KqbRnvoTWv1Hn3dIeNxqR4Wlh3J6Q9rs3g.apk",
   macLinux: RELEASES,
 
-  web: 'https://copy-me.vercel.app',
+  web: 'https://copyme-web.vercel.app',
 };
